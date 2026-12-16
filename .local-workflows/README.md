@@ -156,3 +156,17 @@ Examples:
 | `'node' was not found` | Install Node.js, then open a new PowerShell window. |
 | `git-koi checksum mismatch` | Run the script again. If it still fails, don't use that download. Check the [git-koi releases page](https://github.com/yalongwastaken/git-koi/releases). |
 | `git push failed` | Run `git pull`, then push again. |
+
+---
+
+## Tech Stack badges
+
+The animated badges in the README's **Tech Stack** table live in `assets/badges/`. Each one glows, has a light streak sweep across it, and pops its logo. `tech-badges/build-badges.py` makes them from shields.io badges and rewrites the table between the `<!-- tech-stack:start -->` and `<!-- tech-stack:end -->` markers in `README.md`.
+
+To add, remove or reorder a badge, edit the `MAIN` list (the table everyone sees) or the `MORE` list (folded away under "More tech I use day to day") at the top of the script, then run it from the repository root:
+
+```powershell
+python .local-workflows/tech-badges/build-badges.py
+```
+
+It needs Python 3 and internet access. It stops with a message if shields.io has no logo for a slug. Look up the right slug on <https://simpleicons.org>. For a tool with no logo there, put a small white SVG in `tech-badges/icons/` and use `icon:<file name>` as its logo. `.imgbotconfig` keeps ImgBot away from `assets/badges/`, because optimizing these files would strip the animation.
