@@ -73,6 +73,7 @@ Caught between the exhausting silence of the job hunt and the high stakes of pur
       <img src="assets/badges/go.svg" alt="Go">
       <img src="assets/badges/typescript.svg" alt="TypeScript">
       <img src="assets/badges/javascript.svg" alt="JavaScript">
+      <img src="assets/badges/php.svg" alt="PHP">
       <img src="assets/badges/bash.svg" alt="Bash">
     </td>
   </tr>
@@ -98,24 +99,36 @@ Caught between the exhausting silence of the job hunt and the high stakes of pur
       <img src="assets/badges/scikit-learn.svg" alt="scikit-learn">
       <img src="assets/badges/scipy.svg" alt="SciPy">
       <img src="assets/badges/matplotlib.svg" alt="Matplotlib">
+      <img src="assets/badges/seaborn.svg" alt="Seaborn">
       <img src="assets/badges/plotly.svg" alt="Plotly">
       <img src="assets/badges/jupyter.svg" alt="Jupyter">
       <img src="assets/badges/google-colab.svg" alt="Google Colab">
       <img src="assets/badges/kaggle.svg" alt="Kaggle">
       <img src="assets/badges/weights-biases.svg" alt="Weights &amp; Biases">
       <img src="assets/badges/anaconda.svg" alt="Anaconda">
+      <img src="assets/badges/google-analytics.svg" alt="Google Analytics">
     </td>
   </tr>
   <tr>
-    <td align="center"><b>🚀<br>Deployment<br>&amp; Web</b></td>
+    <td align="center"><b>🌐<br>Web &amp;<br>Deployment</b></td>
     <td align="center">
+      <img src="assets/badges/html5.svg" alt="HTML5">
+      <img src="assets/badges/css.svg" alt="CSS">
+      <img src="assets/badges/react.svg" alt="React">
+      <img src="assets/badges/tailwind-css.svg" alt="Tailwind CSS">
       <img src="assets/badges/docker.svg" alt="Docker">
       <img src="assets/badges/fastapi.svg" alt="FastAPI">
       <img src="assets/badges/streamlit.svg" alt="Streamlit">
       <img src="assets/badges/gradio.svg" alt="Gradio">
-      <img src="assets/badges/react.svg" alt="React">
-      <img src="assets/badges/tailwind-css.svg" alt="Tailwind CSS">
+    </td>
+  </tr>
+  <tr>
+    <td align="center"><b>🗄️<br>Databases</b></td>
+    <td align="center">
       <img src="assets/badges/postgresql.svg" alt="PostgreSQL">
+      <img src="assets/badges/mysql.svg" alt="MySQL">
+      <img src="assets/badges/sqlite.svg" alt="SQLite">
+      <img src="assets/badges/oracle.svg" alt="Oracle">
       <img src="assets/badges/mongodb.svg" alt="MongoDB">
       <img src="assets/badges/supabase.svg" alt="Supabase">
     </td>
@@ -126,34 +139,105 @@ Caught between the exhausting silence of the job hunt and the high stakes of pur
       <img src="assets/badges/latex.svg" alt="LaTeX">
       <img src="assets/badges/overleaf.svg" alt="Overleaf">
       <img src="assets/badges/arxiv.svg" alt="arXiv">
+      <img src="assets/badges/doi.svg" alt="DOI">
       <img src="assets/badges/google-scholar.svg" alt="Google Scholar">
       <img src="assets/badges/orcid.svg" alt="ORCID">
       <img src="assets/badges/researchgate.svg" alt="ResearchGate">
     </td>
   </tr>
   <tr>
-    <td align="center"><b>🧰<br>Tools &amp;<br>AI Assistants</b></td>
+    <td align="center"><b>🧰<br>Dev Tools</b></td>
     <td align="center">
       <img src="assets/badges/git.svg" alt="Git">
+      <img src="assets/badges/github.svg" alt="GitHub">
       <img src="assets/badges/github-actions.svg" alt="GitHub Actions">
+      <img src="assets/badges/vs-code.svg" alt="VS Code">
+      <img src="assets/badges/prettier.svg" alt="Prettier">
       <img src="assets/badges/linux.svg" alt="Linux">
+    </td>
+  </tr>
+  <tr>
+    <td align="center"><b>🤖<br>AI Assistants</b></td>
+    <td align="center">
       <img src="assets/badges/claude.svg" alt="Claude">
       <img src="assets/badges/github-copilot.svg" alt="GitHub Copilot">
       <img src="assets/badges/gemini.svg" alt="Gemini">
+      <img src="assets/badges/notebooklm.svg" alt="NotebookLM">
       <img src="assets/badges/ollama.svg" alt="Ollama">
     </td>
   </tr>
   <tr>
-    <td align="center"><b>🛡️<br>Security &amp;<br>Bug Bounty</b></td>
+    <td align="center"><b>🎨<br>Design &amp; 3D</b></td>
+    <td align="center">
+      <img src="assets/badges/photoshop.svg" alt="Photoshop">
+      <img src="assets/badges/canva.svg" alt="Canva">
+      <img src="assets/badges/tinkercad.svg" alt="Tinkercad">
+    </td>
+  </tr>
+  <tr>
+    <td align="center"><b>🛡️<br>Security,<br>Privacy &amp;<br>Bug Bounty</b></td>
     <td align="center">
       <img src="assets/badges/kali-linux.svg" alt="Kali Linux">
       <img src="assets/badges/burp-suite.svg" alt="Burp Suite">
       <img src="assets/badges/wireshark.svg" alt="Wireshark">
+      <img src="assets/badges/nmap.svg" alt="Nmap">
       <img src="assets/badges/metasploit.svg" alt="Metasploit">
+      <img src="assets/badges/john-the-ripper.svg" alt="John the Ripper">
       <img src="assets/badges/owasp.svg" alt="OWASP">
+      <img src="assets/badges/tor-browser.svg" alt="Tor Browser">
+      <img src="assets/badges/tails.svg" alt="Tails">
     </td>
   </tr>
 </table>
+
+<details>
+<summary><b>🧩 More tech I use day to day</b></summary>
+<br>
+
+<table>
+  <tr>
+    <td align="center"><b>🖥️<br>Operating<br>Systems</b></td>
+    <td align="center">
+      <img src="assets/badges/windows-11.svg" alt="Windows 11">
+      <img src="assets/badges/ubuntu.svg" alt="Ubuntu">
+      <img src="assets/badges/android.svg" alt="Android">
+      <img src="assets/badges/ios.svg" alt="iOS">
+    </td>
+  </tr>
+  <tr>
+    <td align="center"><b>🌍<br>Browsers</b></td>
+    <td align="center">
+      <img src="assets/badges/brave.svg" alt="Brave">
+      <img src="assets/badges/chrome.svg" alt="Chrome">
+      <img src="assets/badges/firefox.svg" alt="Firefox">
+    </td>
+  </tr>
+  <tr>
+    <td align="center"><b>💬<br>Community</b></td>
+    <td align="center">
+      <img src="assets/badges/stack-overflow.svg" alt="Stack Overflow">
+      <img src="assets/badges/discord.svg" alt="Discord">
+      <img src="assets/badges/dev-to.svg" alt="Dev.to">
+      <img src="assets/badges/reddit.svg" alt="Reddit">
+    </td>
+  </tr>
+  <tr>
+    <td align="center"><b>🏠<br>HomeLab</b></td>
+    <td align="center">
+      <img src="assets/badges/raspberry-pi.svg" alt="Raspberry Pi">
+      <img src="assets/badges/home-assistant.svg" alt="Home Assistant">
+    </td>
+  </tr>
+  <tr>
+    <td align="center"><b>⛓️<br>Blockchain</b></td>
+    <td align="center">
+      <img src="assets/badges/bitcoin.svg" alt="Bitcoin">
+      <img src="assets/badges/ethereum.svg" alt="Ethereum">
+    </td>
+  </tr>
+</table>
+
+</details>
 <!-- tech-stack:end -->
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:38BDF8,100:F2B705&height=4&width=1000" width="100%"/>
