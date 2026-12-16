@@ -61,24 +61,100 @@ Caught between the exhausting silence of the job hunt and the high stakes of pur
 
 ## 🛠️ Tech Stack
 
-| **Category** | | | | | | |
-|---|---|---|---|---|---|---|
-| **Programming** | ![C](https://img.shields.io/badge/C%20-%23E34F26.svg?&style=for-the-badge&logo=C&logoColor=white) | ![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=c%2B%2B&logoColor=white) | ![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white) | ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) | ![Go](https://img.shields.io/badge/go-%2300ADD8.svg?style=for-the-badge&logo=go&logoColor=white) | ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white) |
-| **AI / ML Frameworks** | ![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white) | ![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white) | ![YOLO](https://img.shields.io/badge/YOLOv8-111F68?style=for-the-badge&logo=yolo&logoColor=white) | ![Keras](https://img.shields.io/badge/Keras-%23D00000.svg?style=for-the-badge&logo=Keras&logoColor=white) | ![Hugging Face](https://img.shields.io/badge/-HuggingFace-FDEE21?style=for-the-badge&logo=HuggingFace&logoColor=black) | ![conda](https://img.shields.io/badge/conda-342B029.svg?&style=for-the-badge&logo=anaconda&logoColor=white) |
-| **Data Analysis** | ![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white) | ![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white) | ![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white) | ![Matplotlib](https://img.shields.io/badge/Matplotlib-%23ffffff.svg?style=for-the-badge&logo=Matplotlib&logoColor=black) | ![SciPy](https://img.shields.io/badge/SciPy-%230C55A5.svg?style=for-the-badge&logo=scipy&logoColor=white) | ![Seaborn](https://img.shields.io/badge/Seaborn-444876?style=for-the-badge&logo=python&logoColor=white) |
-| **Databases** | ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white) | ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white) | ![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white) | ![SQLite](https://img.shields.io/badge/sqlite-%2307405e.svg?style=for-the-badge&logo=sqlite&logoColor=white) | ![Supabase](https://img.shields.io/badge/Supabase-3FCF8E?style=for-the-badge&logo=supabase&logoColor=white) | ![Oracle](https://img.shields.io/badge/Oracle-F80000?style=for-the-badge&logo=oracle&logoColor=white) |
-| **Web** | ![HTML](https://img.shields.io/badge/html%20-%23E34F26.svg?&style=for-the-badge&logo=html5&logoColor=white) | ![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white) | ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css&logoColor=white) | ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black) | ![TailwindCSS](https://img.shields.io/badge/tailwindcss-%2338B2AC.svg?style=for-the-badge&logo=tailwind-css&logoColor=white) | ![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) |
-| **Tools & Design** | ![Git](https://img.shields.io/badge/git%20-%23F05033.svg?&style=for-the-badge&logo=git&logoColor=white) | ![VSCode](https://img.shields.io/badge/-vscode-00a8e8?style=for-the-badge&logo=visual-studio-code) | ![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white) | ![Photoshop](https://img.shields.io/badge/Photoshop-31A8FF?style=for-the-badge&logo=adobephotoshop&logoColor=white) | ![Canva](https://img.shields.io/badge/Canva-00C4CC?style=for-the-badge&logo=canva&logoColor=white) | ![tinkercad](https://img.shields.io/badge/tinkercad-1477D1?style=for-the-badge&logo=tinkercad&logoColor=white) |
-| **Academic &<br>Research** | ![DOI](https://img.shields.io/badge/DOI-0085CA?style=for-the-badge&logo=doi&logoColor=white) | ![ORCID](https://img.shields.io/badge/ORCID-A6CE39?style=for-the-badge&logo=orcid&logoColor=white) | ![Overleaf](https://img.shields.io/badge/Overleaf-47A141?style=for-the-badge&logo=overleaf&logoColor=white) | ![ResearchGate](https://img.shields.io/badge/ResearchGate-00CCBB?style=for-the-badge&logo=researchgate&logoColor=white) | ![Google Scholar](https://img.shields.io/badge/Google_Scholar-4285F4?style=for-the-badge&logo=google-scholar&logoColor=white) | ![arXiv](https://img.shields.io/badge/arXiv-B31B1B?style=for-the-badge&logo=arxiv&logoColor=white) |
-| **Analytics** | ![Google Analytics](https://img.shields.io/badge/Google%20Analytics-E37400?style=for-the-badge&logo=google%20analytics&logoColor=white) | ![Mixpanel](https://img.shields.io/badge/Mixpanel-7856FF?style=for-the-badge&logo=mixpanel&logoColor=white) | ![Hotjar](https://img.shields.io/badge/Hotjar-FF3C00?style=for-the-badge&logo=hotjar&logoColor=white) | ![Amplitude](https://img.shields.io/badge/Amplitude-1D9BF0?style=for-the-badge&logo=amplitude&logoColor=white) | ![Matomo](https://img.shields.io/badge/Matomo-3152A0?style=for-the-badge&logo=matomo&logoColor=white) | ![Plausible](https://img.shields.io/badge/Plausible-5850EC?style=for-the-badge&logo=simpleanalytics&logoColor=white) |
-| **Artificial<br>Intelligence** | ![Claude](https://img.shields.io/badge/Claude-D97757?style=for-the-badge&logo=claude&logoColor=white) | ![GitHub Copilot](https://img.shields.io/badge/github%20copilot-000000?style=for-the-badge&logo=githubcopilot&logoColor=white) | ![Google Gemini](https://img.shields.io/badge/Google%20Gemini-8E75B2?style=for-the-badge&logo=googlegemini&logoColor=white) | ![Midjourney](https://img.shields.io/badge/Midjourney-000000?style=for-the-badge&logo=midjourney&logoColor=white) | ![NotebookLM](https://img.shields.io/badge/notebooklm-000000?style=for-the-badge&logo=notebooklm&logoColor=white) | ![Ollama](https://img.shields.io/badge/ollama-000000?style=for-the-badge&logo=ollama&logoColor=white) |
-| **Community** | ![Kaggle](https://img.shields.io/badge/Kaggle-20BEFF?style=for-the-badge&logo=Kaggle&logoColor=white) | ![Discord](https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white) | ![Stack Overflow](https://img.shields.io/badge/Stack_Overflow-F58025?style=for-the-badge&logo=stack-overflow&logoColor=white) | ![Dev.to](https://img.shields.io/badge/dev.to-0A0A0A?style=for-the-badge&logo=devdotto&logoColor=white) | ![Reddit](https://img.shields.io/badge/Reddit-FF4500?style=for-the-badge&logo=reddit&logoColor=white) | ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white) |
-| **Cryptocurrency** | ![Bitcoin](https://img.shields.io/badge/Bitcoin-000000?style=for-the-badge&logo=bitcoin&logoColor=white) | ![Ethereum](https://img.shields.io/badge/Ethereum-3C3C3D?style=for-the-badge&logo=ethereum&logoColor=white) | ![Binance](https://img.shields.io/badge/Binance-F0B90B?style=for-the-badge&logo=binance&logoColor=white) | ![Coinbase](https://img.shields.io/badge/Coinbase-0052FF?style=for-the-badge&logo=coinbase&logoColor=white) | ![Litecoin](https://img.shields.io/badge/Litecoin-A6A9AA?style=for-the-badge&logo=litecoin&logoColor=white) | ![Tether](https://img.shields.io/badge/Tether-50AF95?style=for-the-badge&logo=tether&logoColor=white) |
-| **HomeLab** | ![Home Assistant](https://img.shields.io/badge/Home%20Assistant-18BCF2?style=for-the-badge&logo=Home%20Assistant&logoColor=white) | ![Raspberry Pi](https://img.shields.io/badge/Raspberry_Pi-A22846?style=for-the-badge&logo=raspberry-pi&logoColor=white) | ![Synology](https://img.shields.io/badge/Synology-B5B5B6?style=for-the-badge&logo=synology&logoColor=white) | ![Grafana](https://img.shields.io/badge/Grafana-F46800?style=for-the-badge&logo=grafana&logoColor=white) | ![Prometheus](https://img.shields.io/badge/Prometheus-E6522C?style=for-the-badge&logo=prometheus&logoColor=white) | ![Zigbee](https://img.shields.io/badge/Zigbee-EA0000?style=for-the-badge&logo=zigbee&logoColor=white) |
-| **Linters** | ![Prettier](https://img.shields.io/badge/prettier-1A2C34?style=for-the-badge&logo=prettier&logoColor=F7BA3E) | ![ESLint](https://img.shields.io/badge/ESLint-4B32C3?style=for-the-badge&logo=eslint&logoColor=white) | ![Pylint](https://img.shields.io/badge/Pylint-3776AB?style=for-the-badge&logo=python&logoColor=white) | ![Flake8](https://img.shields.io/badge/Flake8-3776AB?style=for-the-badge&logo=python&logoColor=white) | ![Stylelint](https://img.shields.io/badge/Stylelint-263238?style=for-the-badge&logo=stylelint&logoColor=white) | ![SonarQube](https://img.shields.io/badge/SonarQube-4E9BCD?style=for-the-badge&logo=sonarqube&logoColor=white) |
-| **OS** | ![Android](https://img.shields.io/badge/Android-3DDC84?style=for-the-badge&logo=android&logoColor=white) | ![iOS](https://img.shields.io/badge/iOS-000000?style=for-the-badge&logo=ios&logoColor=white) | ![Kali Linux](https://img.shields.io/badge/Kali_Linux-557C94?style=for-the-badge&logo=kali-linux&logoColor=white) | ![Tails](https://img.shields.io/badge/Tails%20-56347C?&style=for-the-badge&logo=tails&logoColor=white) | ![Ubuntu](https://img.shields.io/badge/Ubuntu-E95420?style=for-the-badge&logo=ubuntu&logoColor=white) | ![Windows 11](https://img.shields.io/badge/Windows_11-0078d4?style=for-the-badge&logo=windows-11&logoColor=white) |
-| **Security<br>Tools** | ![Wireshark](https://img.shields.io/badge/Wireshark-1679A7?style=for-the-badge&logo=Wireshark&logoColor=white) | ![Burp Suite](https://img.shields.io/badge/burpsuite-FF6633?style=for-the-badge&logo=burpsuite&logoColor=white) | ![Metasploit](https://img.shields.io/badge/metasploit-2596CD?style=for-the-badge&logo=metasploit&logoColor=white) | ![Nmap](https://img.shields.io/badge/Nmap-000000?style=for-the-badge&logo=nmap&logoColor=white) | ![OWASP](https://img.shields.io/badge/OWASP-000000?style=for-the-badge&logo=owasp&logoColor=white) | ![John the Ripper](https://img.shields.io/badge/John_the_Ripper-000000?style=for-the-badge&logo=johntheripper&logoColor=white) |
-| **Web Browsers** | ![Brave](https://img.shields.io/badge/Brave-FF1B2D?style=for-the-badge&logo=Brave&logoColor=white) | ![Google Chrome](https://img.shields.io/badge/Google_chrome-4285F4?style=for-the-badge&logo=Google-chrome&logoColor=white) | ![Tor Browser](https://img.shields.io/badge/Tor_Browser-7D4698?style=for-the-badge&logo=Tor-Browser&logoColor=white) | ![Firefox](https://img.shields.io/badge/Firefox-FF7139?style=for-the-badge&logo=firefox-browser&logoColor=white) | ![Microsoft Edge](https://img.shields.io/badge/Microsoft_Edge-0078D7?style=for-the-badge&logo=microsoft-edge&logoColor=white) | ![Opera](https://img.shields.io/badge/Opera-FF1B2D?style=for-the-badge&logo=opera&logoColor=white) |
+<!-- tech-stack:start -->
+<table>
+  <tr>
+    <td align="center"><b>💻<br>Languages</b></td>
+    <td align="center">
+      <img src="assets/badges/python.svg" alt="Python">
+      <img src="assets/badges/cpp.svg" alt="C++">
+      <img src="assets/badges/c.svg" alt="C">
+      <img src="assets/badges/java.svg" alt="Java">
+      <img src="assets/badges/go.svg" alt="Go">
+      <img src="assets/badges/typescript.svg" alt="TypeScript">
+      <img src="assets/badges/javascript.svg" alt="JavaScript">
+      <img src="assets/badges/bash.svg" alt="Bash">
+    </td>
+  </tr>
+  <tr>
+    <td align="center"><b>🧠<br>Deep Learning<br>&amp; Vision</b></td>
+    <td align="center">
+      <img src="assets/badges/pytorch.svg" alt="PyTorch">
+      <img src="assets/badges/tensorflow.svg" alt="TensorFlow">
+      <img src="assets/badges/keras.svg" alt="Keras">
+      <img src="assets/badges/lightning.svg" alt="Lightning">
+      <img src="assets/badges/hugging-face.svg" alt="Hugging Face">
+      <img src="assets/badges/opencv.svg" alt="OpenCV">
+      <img src="assets/badges/ultralytics-yolo.svg" alt="Ultralytics YOLO">
+      <img src="assets/badges/onnx.svg" alt="ONNX">
+      <img src="assets/badges/cuda.svg" alt="CUDA">
+    </td>
+  </tr>
+  <tr>
+    <td align="center"><b>📊<br>Data Science</b></td>
+    <td align="center">
+      <img src="assets/badges/numpy.svg" alt="NumPy">
+      <img src="assets/badges/pandas.svg" alt="Pandas">
+      <img src="assets/badges/scikit-learn.svg" alt="scikit-learn">
+      <img src="assets/badges/scipy.svg" alt="SciPy">
+      <img src="assets/badges/matplotlib.svg" alt="Matplotlib">
+      <img src="assets/badges/plotly.svg" alt="Plotly">
+      <img src="assets/badges/jupyter.svg" alt="Jupyter">
+      <img src="assets/badges/google-colab.svg" alt="Google Colab">
+      <img src="assets/badges/kaggle.svg" alt="Kaggle">
+      <img src="assets/badges/weights-biases.svg" alt="Weights &amp; Biases">
+      <img src="assets/badges/anaconda.svg" alt="Anaconda">
+    </td>
+  </tr>
+  <tr>
+    <td align="center"><b>🚀<br>Deployment<br>&amp; Web</b></td>
+    <td align="center">
+      <img src="assets/badges/docker.svg" alt="Docker">
+      <img src="assets/badges/fastapi.svg" alt="FastAPI">
+      <img src="assets/badges/streamlit.svg" alt="Streamlit">
+      <img src="assets/badges/gradio.svg" alt="Gradio">
+      <img src="assets/badges/react.svg" alt="React">
+      <img src="assets/badges/tailwind-css.svg" alt="Tailwind CSS">
+      <img src="assets/badges/postgresql.svg" alt="PostgreSQL">
+      <img src="assets/badges/mongodb.svg" alt="MongoDB">
+      <img src="assets/badges/supabase.svg" alt="Supabase">
+    </td>
+  </tr>
+  <tr>
+    <td align="center"><b>📚<br>Research<br>&amp; Writing</b></td>
+    <td align="center">
+      <img src="assets/badges/latex.svg" alt="LaTeX">
+      <img src="assets/badges/overleaf.svg" alt="Overleaf">
+      <img src="assets/badges/arxiv.svg" alt="arXiv">
+      <img src="assets/badges/google-scholar.svg" alt="Google Scholar">
+      <img src="assets/badges/orcid.svg" alt="ORCID">
+      <img src="assets/badges/researchgate.svg" alt="ResearchGate">
+    </td>
+  </tr>
+  <tr>
+    <td align="center"><b>🧰<br>Tools &amp;<br>AI Assistants</b></td>
+    <td align="center">
+      <img src="assets/badges/git.svg" alt="Git">
+      <img src="assets/badges/github-actions.svg" alt="GitHub Actions">
+      <img src="assets/badges/linux.svg" alt="Linux">
+      <img src="assets/badges/claude.svg" alt="Claude">
+      <img src="assets/badges/github-copilot.svg" alt="GitHub Copilot">
+      <img src="assets/badges/gemini.svg" alt="Gemini">
+      <img src="assets/badges/ollama.svg" alt="Ollama">
+    </td>
+  </tr>
+  <tr>
+    <td align="center"><b>🛡️<br>Security &amp;<br>Bug Bounty</b></td>
+    <td align="center">
+      <img src="assets/badges/kali-linux.svg" alt="Kali Linux">
+      <img src="assets/badges/burp-suite.svg" alt="Burp Suite">
+      <img src="assets/badges/wireshark.svg" alt="Wireshark">
+      <img src="assets/badges/metasploit.svg" alt="Metasploit">
+      <img src="assets/badges/owasp.svg" alt="OWASP">
+    </td>
+  </tr>
+</table>
+<!-- tech-stack:end -->
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:38BDF8,100:F2B705&height=4&width=1000" width="100%"/>
 
