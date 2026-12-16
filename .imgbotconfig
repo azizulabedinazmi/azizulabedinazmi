@@ -1,5 +1,6 @@
 {
   "ignoredFiles": [
-    "assets/orcid-animated.svg"
+    "assets/orcid-animated.svg",
+    "assets/badges/*"
   ]
 }
